@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Scroll Animation Portfolio | GSAP</title>
+    <link rel="stylesheet" href="styles.css" />
+    <!-- GSAP Core -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <!-- GSAP ScrollTrigger Plugin -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <!-- Lenis Smooth Scroll -->
+    <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+  </head>
+  <body>
+    <!-- Hero Section with Intro Animation -->
+    <section class="hero">
+      <div class="hero-content">
+        <h1 class="hero-title">
+          <span class="title-line">Creative</span>
+          <span class="title-line">Portfolio</span>
+        </h1>
+        <p class="hero-subtitle">A collection of selected works</p>
+        <div class="scroll-indicator">
+          <span>Scroll to explore</span>
+          <div class="scroll-arrow"></div>
+        </div>
+      </div>
+      <div class="hero-background">
+        <div class="bg-circle circle-1"></div>
+        <div class="bg-circle circle-2"></div>
+        <div class="bg-circle circle-3"></div>
+      </div>
+    </section>
+
+    <!-- Spotlight Section with Project Gallery -->
+    <section class="spotlight">
+      <div class="project-index">
+        <h1>01/10</h1>
+      </div>
+
+      <div class="project-images">
+        <div class="project-img"><img src="public/img1.jpg" alt="Human Form Study" /></div>
+        <div class="project-img"><img src="public/img2.jpg" alt="Interior Light" /></div>
+        <div class="project-img"><img src="public/img3.jpg" alt="Project 21" /></div>
+        <div class="project-img"><img src="public/img4.jpg" alt="Shadow Portraits" /></div>
+        <div class="project-img"><img src="public/img5.jpg" alt="Everyday Objects" /></div>
+        <div class="project-img"><img src="public/img6.jpg" alt="Unit 07 Care" /></div>
+        <div class="project-img"><img src="public/img7.jpg" alt="Motion Practice" /></div>
+        <div class="project-img"><img src="public/img8.jpg" alt="Noonlight Series" /></div>
+        <div class="project-img"><img src="public/img9.jpg" alt="Material Stillness" /></div>
+        <div class="project-img"><img src="public/img10.jpg" alt="Quiet Walk" /></div>
+      </div>
+
+      <div class="project-names">
+        <p>Human Form Study</p>
+        <p>Interior Light</p>
+        <p>Project 21</p>
+        <p>Shadow Portraits</p>
+        <p>Everyday Objects</p>
+        <p>Unit 07 Care</p>
+        <p>Motion Practice</p>
+        <p>Noonlight Series</p>
+        <p>Material Stillness</p>
+        <p>Quiet Walk</p>
+      </div>
+
+      <div class="progress-bar">
+        <div class="progress-fill"></div>
+      </div>
+    </section>
+
+    <!-- Features Section with Horizontal Scroll -->
+    <section class="features">
+      <div class="features-wrapper">
+        <div class="feature-card">
+          <div class="card-number">01</div>
+          <h2>Photography</h2>
+          <p>Capturing moments that tell stories through light and shadow.</p>
+        </div>
+        <div class="feature-card">
+          <div class="card-number">02</div>
+          <h2>Design</h2>
+          <p>Creating visual experiences that resonate and inspire action.</p>
+        </div>
+        <div class="feature-card">
+          <div class="card-number">03</div>
+          <h2>Motion</h2>
+          <p>Bringing ideas to life through fluid animation and movement.</p>
+        </div>
+        <div class="feature-card">
+          <div class="card-number">04</div>
+          <h2>Art Direction</h2>
+          <p>Guiding creative vision from concept to final execution.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Text Reveal Section -->
+    <section class="text-reveal">
+      <div class="reveal-container">
+        <div class="reveal-line">
+          <span class="reveal-word">We</span>
+          <span class="reveal-word">create</span>
+          <span class="reveal-word">digital</span>
+        </div>
+        <div class="reveal-line">
+          <span class="reveal-word">experiences</span>
+          <span class="reveal-word">that</span>
+          <span class="reveal-word">matter</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Parallax Gallery Section -->
+    <section class="parallax-gallery">
+      <div class="parallax-item item-1">
+        <img src="public/img1.jpg" alt="Parallax 1" />
+      </div>
+      <div class="parallax-item item-2">
+        <img src="public/img3.jpg" alt="Parallax 2" />
+      </div>
+      <div class="parallax-item item-3">
+        <img src="public/img5.jpg" alt="Parallax 3" />
+      </div>
+      <div class="gallery-text">
+        <h2>Endless Possibilities</h2>
+      </div>
+    </section>
+
+    <!-- Outro Section -->
+    <section class="outro">
+      <div class="outro-content">
+        <p class="outro-text">Scroll complete</p>
+        <div class="outro-cta">
+          <span>Let's work together</span>
+        </div>
+      </div>
+    </section>
+
+    <script src="script.js"></script>
+  </body>
+</html>
